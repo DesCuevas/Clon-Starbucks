@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.header-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 0px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.logo-header {
+    width: 70px;
+    padding-left: 10px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.header-actions a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 20px;
+}
+
+.boton-ingresar{
+    display: inline-block; /* Permite padding y márgenes correctos */
+    padding: 10px 10px !important; /* Tamaño interno del botón */
+    background-color: #ffffff; /* Color de fondo */
+    border: 1px solid black;
+    text-decoration: none; /* Elimina la línea del enlace */
+    border-radius: 50px; /* Bordes redondeados */
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: background-color 0.3s; /* Transición suave para hover */
+}
+
+.boton-unete{
+    display: inline-block; /* Permite padding y márgenes correctos */
+    padding: 10px 10px !important; /* Tamaño interno del botón */
+    background-color: #000000; /* Color de fondo */
+    color: rgb(255, 255, 255) !important; /*Color del texto */
+    text-decoration: none; /* Elimina la línea del enlace */
+    border-radius: 50px; /* Bordes redondeados */
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: background-color 0.3s; /* Transición suave para hover */
+}
+
+.promo {
+    display: flex;
+    gap: 0px;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+.promo-content {
+  flex: 1;
+  text-align: center;
+  padding: 0px; 
+  padding-top: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.promo-media {
+  flex: 1;
+}
+
+.promo-media img{
+    width: 100%;
+}
+
+.promo-hero {
+    background-color: #32462f;
+    color: #d1d1aa;
+}
+
+.promo-product {
+    color: #32462f;
+    background-color: #d1d1aa;
+}
+
+.promo-rewards {
+    background-color: #32462f;
+    color: #d1d1aa;
+}
+
+.promo-cups {
+    color: #d1d1aa;
+    background-color: #5f4633;
+}
+
+.promo-cta {
+  border: 1px solid black;
+  padding: 10px 20px;
+  border-radius: 25px;
+
+  text-decoration: none;
+  color: black;
+  margin-top: 50px;
+}
+
+.site-footer {
+  background-color: #f7f7f7;
+}
+
+.info-strip{
+    display: flex;
+    gap: 50px;
+    margin: 20px auto;
+    max-width: 1200px;
+    text-align: center;
+    height: 200px;
+    justify-content: space-around;
+}
+
+.info-strip p{
+    margin-top: 30px;
+}
+
+.info-strip h1{
+    margin-top: 20px;
+}
+
+.eventos {
+    flex: 1;
+    background-color: #32462f;
+    color: #d1d1aa;
+    
+}
+
+.terminos {
+    flex: 1;
+    background-color: #d1d1aa;
+    color: #32462f;
+    
+}
+
+.info-strip a{
+    border: 1px solid black;
+    padding: 10px 20px;
+    border-radius: 25px;
+
+    text-decoration: none;
+    color: black;
+    margin-top: 50px;
+}
+
+
+.footer-inner {
+  display: flex;
+  justify-content: space-around;
+  text-decoration: none;
+  font-weight: lighter;
+}
+
+.footer-inner li{
+    text-decoration: none;
+    color: rgb(70, 70, 70) !important;
+    font-weight: lighter;
+    list-style: none;
+}
+
+.footer-inner a {
+  color: rgb(70, 70, 70);
+  text-decoration: none;
+  font-weight: lighter;
+}
+
+.footer-inner a:hover{
+    color: #000000;
+}
+
+.footer-bottom{
+    text-align: center;
+    font-weight: lighter;
+    color: #434343;
+}
+
+
